@@ -453,8 +453,114 @@ const SESSIONS = [
       ]}}
     ]}
   },
-  { id: "s3", n: 3, soon: true },
-  { id: "s4", n: 4, soon: true },
+  {
+    id: "geo", n: 3, when: "13 Nov", short: "LinkedIn & GEO",
+    speaker: "Cindy Leong", org: "LinkedIn × ESSEC",
+    topic: "Audiences, and LinkedIn in the age of AI answers.", gameName: "Signal Boost",
+    blurb: "Madina's lecture on media planning and audience insight, then a Digital Platforms Test Drive with LinkedIn on moving from SEO to GEO. Revise the 29 slides, then play three rounds.",
+    slides: { dir: "slides/linkedin-geo", count: 29, perSheet: 8, pdf: "slides/linkedin-geo/linkedin-geo-13-nov.pdf" },
+    takeaways: [
+      "The media strategy sets the direction (how, where and when to reach people); the media plan turns it into channels, budgets and timing.",
+      "Planning runs in six steps: business context, audience insights, channel choices, investment, measurement plan, then the media plan itself.",
+      "Audience insights are qualitative (what people care about, from GWI, Nielsen or GA4). Audience size is quantitative and comes from the platforms where you buy (Meta, TikTok, LinkedIn, Google). Knowing both cuts wasted impressions.",
+      "Customers are not worth the same: map profitability against satisfaction to spot star customers, free riders, vulnerable customers and lost causes.",
+      "Cindy Leong runs LinkedIn's Scaled Agency team for APAC. LinkedIn grows by helping independent agencies get better at the platform, so every client of those agencies benefits.",
+      "GEO (generative engine optimisation): when people ask an AI assistant instead of a search engine, brands compete to be cited in the answer, not to rank on a page.",
+      "LinkedIn content travels well into AI answers because it comes from named people with real job titles and companies, and it stays current.",
+      "AI deep-research tools can draft an audience brief in minutes, but every source they cite still needs checking."
+    ],
+    game: { type: "stages", stages: [
+      { name: "Insight or size?", game: { type: "sort", bins: [
+        { key: "ins", name: "Audience insight", hint: "Qualitative: who they are and what moves them" },
+        { key: "size", name: "Audience size", hint: "Quantitative: how many people you can actually reach" }
+      ], items: [
+        { n: "Which values matter most to 25–34-year-old runners", b: "ins", e: "Motivations and attitudes are insight, typically from survey tools like GWI." },
+        { n: "How many LinkedIn members match “marketing director, Singapore”", b: "size", e: "A reachable count from the buying platform is sizing: LinkedIn Campaign Manager's forecast." },
+        { n: "A GWI survey on media habits", b: "ins", e: "Subscription research tools describe the audience; they don't tell you how many you can buy." },
+        { n: "Meta's reach estimate for an Advantage+ audience", b: "size", e: "Platform reach estimates are sizing, though with AI targeting they show a broad reachable pool." },
+        { n: "Google Keyword Planner search-volume forecast", b: "size", e: "Forecast volumes, clicks and costs are quantitative sizing." },
+        { n: "GA4 report on which pages site visitors browse", b: "ins", e: "Site-side analytics tell you about behaviour and interests: insight." },
+        { n: "TikTok count of accounts that saw ads in the last 30 days", b: "size", e: "TikTok Audience Insights counts accounts (not people) for sizing." },
+        { n: "Which message tone resonates with Gen Z", b: "ins", e: "Messaging preferences are qualitative insight." },
+        { n: "LinkedIn's 300-member minimum to serve a campaign", b: "size", e: "A sizing rule: 300 members minimum, 50,000+ recommended." },
+        { n: "Nielsen data on the shows they watch", b: "ins", e: "Media consumption profiles from research tools inform channel and message choices." }
+      ]}},
+      { name: "Customer value match", game: { type: "memory", pairs: [
+        ["Star customers", "High profit for you, high satisfaction for them"],
+        ["Free riders", "Very happy, but only buy on deals and samples"],
+        ["Vulnerable customers", "Valuable to you, getting little value back"],
+        ["Lost causes", "Low value in both directions"],
+        ["GEO", "Getting cited inside AI-generated answers"],
+        ["Media wastage", "Ads shown to people outside your target"]
+      ]}},
+      { name: "SEO to GEO", game: { type: "quiz", questions: [
+        { q: "What separates a media strategy from a media plan?", a: ["They are the same document", "Strategy sets how, where and when to reach people; the plan details channels, budgets and timing", "The plan comes first, then the strategy", "Strategy is only for TV"], c: 1, e: "Strategy is the direction; the plan is its tactical execution." },
+        { q: "In the six stages of media planning, what comes right before the media plan itself?", a: ["Business context", "Audience insights", "The measurement plan", "Channel choices"], c: 2, e: "Business context → audience insights → channel choices → investment → measurement plan → media plan." },
+        { q: "What does GEO stand for?", a: ["Global Engagement Optimisation", "Generative Engine Optimisation", "Geographic Exposure Ordering", "Growth Engine Operations"], c: 1, e: "It's about visibility inside the answers produced by AI models." },
+        { q: "With SEO you aim to rank on a results page. What do you aim for with GEO?", a: ["More backlinks", "Faster page speed", "Being mentioned or cited in the AI's answer", "Cheaper clicks"], c: 2, e: "A generative engine gives one answer and cites only a few sources. Being one of them is the goal." },
+        { q: "Why does LinkedIn content carry weight in AI answers?", a: ["It's the longest content online", "It comes from identifiable professionals with real titles and companies", "AI models only read LinkedIn", "It is always paid"], c: 1, e: "Named experts, structured company pages and fresh posts are strong credibility signals." },
+        { q: "Who does Cindy Leong's Scaled Agency team work through?", a: ["Individual job seekers", "Independent agencies that run campaigns for many clients", "Only Fortune 500 brands", "Universities"], c: 1, e: "Upskilling one agency improves the LinkedIn campaigns of all its clients: that's how the platform scales." },
+        { q: "Which of these is NOT one of LinkedIn's four revenue lines?", a: ["Talent Solutions", "Marketing Solutions", "Premium Subscriptions", "Hardware sales"], c: 3, e: "The four are Talent, Marketing and Sales Solutions, plus Premium Subscriptions." },
+        { q: "What is the minimum LinkedIn audience size to serve a campaign?", a: ["50 members", "300 members", "5,000 members", "1 million members"], c: 1, e: "300 is the floor; 50,000+ is recommended for good delivery." },
+        { q: "A shopper waits for promotions and loves free samples and birthday gifts. In the customer-value grid she's most likely a…", a: ["Star customer", "Free rider", "Lost cause", "Vulnerable customer"], c: 1, e: "Highly satisfied, but low profitability because she buys mainly on discount." },
+        { q: "An AI deep-research tool drafts your audience brief. What must you still do?", a: ["Nothing, it's always right", "Check the sources it cites", "Delete it", "Translate it"], c: 1, e: "Treat it as a fast first draft and verify the evidence behind it." }
+      ]}}
+    ]}
+  },
+  {
+    id: "cape", n: 4, when: "20 Nov", short: "Budgets & Cape.io",
+    speaker: "Vitaliy Nechaev", org: "Cape.io × ESSEC",
+    topic: "Budget allocation for impact, and APAC ad trends.", gameName: "Split the Budget",
+    blurb: "Madina's lecture on where to put the next dollar and how to prove it worked, then a Test Drive with Cape.io on what's happening in APAC advertising. Revise the 43 slides, then play three rounds.",
+    slides: { dir: "slides/cape-io", count: 43, perSheet: 8, pdf: "slides/cape-io/cape-io-20-nov.pdf" },
+    takeaways: [
+      "Design the plan to learn: build questions into it (best channel split, strongest message, best format per audience) and let results reshape it.",
+      "Judge channels on marginal return, not average return. Once a channel saturates, each extra dollar buys less; marginal ROI shows where the next dollar works hardest.",
+      "Balance the funnel: brand building grows demand over time, performance tactics harvest it now. Don't judge brand work on short-term ROAS alone.",
+      "No single tool proves impact. Combine marketing mix modelling (big picture), incrementality tests (did the ad cause it?) and attribution (day-to-day tuning).",
+      "70/20/10: most budget on proven core channels, a fifth on promising bets that passed tests, a tenth on pure experiments.",
+      "Keep an always-on base so platform algorithms keep learning, add pulses for launches and seasons, and keep investing in brand.",
+      "AI now moves money within a channel; marketers still decide the split across funnel stages, markets and objectives.",
+      "Cape.io (formerly Peach) sits between creative and media: it automates ad versions, checks them, and delivers to 300+ broadcasters and 30+ CTV/OTT platforms. Vitaliy Nechaev leads its ASEAN growth from Singapore."
+    ],
+    game: { type: "stages", stages: [
+      { name: "70 / 20 / 10", game: { type: "sort", bins: [
+        { key: "70", name: "70% · Core", hint: "Proven channels that carry the campaign" },
+        { key: "20", name: "20% · Emerging", hint: "Worked in tests, not fully proven yet" },
+        { key: "10", name: "10% · Innovation", hint: "Pure learning, results not guaranteed" }
+      ], items: [
+        { n: "Search campaign that has delivered steady sales for three years", b: "70", e: "Long, consistent results make it core." },
+        { n: "Always-on Meta campaign with a proven cost per acquisition", b: "70", e: "A reliable performer belongs in the 70%." },
+        { n: "YouTube brand video that drives most of your awareness", b: "70", e: "A proven backbone of the plan." },
+        { n: "TikTok creator campaign that beat targets in two tests", b: "20", e: "Promising test results: scale it up in the 20% before it graduates to core." },
+        { n: "Shopee retail media after one successful pilot", b: "20", e: "Early success, not yet proven at scale." },
+        { n: "Connected-TV ads that showed lift in one market", b: "20", e: "A tested opportunity worth growing." },
+        { n: "First test of ads inside ChatGPT answers", b: "10", e: "New territory: the goal is learning." },
+        { n: "Letting an AI agent build next quarter's media plan", b: "10", e: "An experiment; insights matter more than guaranteed results." },
+        { n: "A shoppable livestream format you've never tried", b: "10", e: "Untested innovation goes in the 10%." }
+      ]}},
+      { name: "Measure it", game: { type: "memory", pairs: [
+        ["Marketing mix modelling", "The big picture across all channels, online and offline"],
+        ["Incrementality test", "Did the ad actually cause the sale?"],
+        ["Attribution", "Fast daily tuning, biased towards the last click"],
+        ["Marginal ROI", "What the next dollar will earn"],
+        ["Pulse campaign", "A short burst around a launch or season"],
+        ["Directional insight", "Guidance from trends when you have no history"]
+      ]}},
+      { name: "The next dollar", game: { type: "quiz", questions: [
+        { q: "Channel A: ROI 4.0, marginal ROI 1.2. Channel B: ROI 2.5, marginal ROI 2.8. Where should the next S$10,000 go?", a: ["Channel A, its ROI is higher", "Channel B, its next dollar earns more", "Split it evenly", "Neither"], c: 1, e: "Average ROI describes the past. Marginal ROI says what extra money will do, and A is saturating." },
+        { q: "A channel's marginal ROI is far below its average ROI. What does that signal?", a: ["It's under-funded", "It's reaching saturation", "Tracking is broken", "It's a brand channel"], c: 1, e: "Diminishing returns: more spend buys little extra volume." },
+        { q: "When is directional insight the right tool?", a: ["When you feel like it", "When planning for awareness", "When you have no historical data", "When choosing between two channels"], c: 2, e: "Use market trends, competitor ads and comparable cases to form a hypothesis when your own data is missing." },
+        { q: "The 80:20 rule works for campaign data, but for customers the evidence points to…", a: ["90:10", "60:20: the top 20% of buyers bring about 60% of sales", "50:50", "100:1"], c: 1, e: "About half of sales come from light buyers, which is why reach and brand still matter." },
+        { q: "What does incremental ROAS (iROAS) measure?", a: ["All revenue after an ad", "Revenue the ads actually caused", "Return on ad spend in one country", "Revenue from search only"], c: 1, e: "It separates sales the ads caused from sales that would have happened anyway." },
+        { q: "Why keep an always-on campaign running instead of switching on and off?", a: ["Platforms charge less on weekends", "Algorithms need steady data to learn (about 50 events in 7 days on Meta)", "It's required by law", "It avoids creative work"], c: 1, e: "Big edits restart the learning phase; add pulses on top of a stable base." },
+        { q: "With tools like Performance Max and Advantage+, what's left for the marketer to decide?", a: ["Nothing at all", "The split across funnel stages, markets and objectives", "Only the logo", "Only the bid per click"], c: 1, e: "AI allocates within a campaign; you allocate across." },
+        { q: "In APAC, how big is retail media compared with linear TV?", a: ["About a tenth", "About the same", "About twice as big", "Ten times bigger"], c: 2, e: "APAC retail media is roughly double linear TV, with Shopee and Grab growing fast." },
+        { q: "What does Cape.io do?", a: ["Sells TV airtime", "Automates, checks and delivers ads between creative teams and media platforms", "Runs a social network", "Builds websites"], c: 1, e: "It's an independent layer that owns no media inventory: creative automation, validation and delivery to broadcasters and CTV." },
+        { q: "What was Cape.io called before its rebrand?", a: ["Peach", "Plum", "Apex", "Orchard"], c: 0, e: "Peach, with TV broadcast roots going back 28 years." }
+      ]}}
+    ]}
+  },
   { id: "s5", n: 5, soon: true },
   { id: "s6", n: 6, soon: true }
 ];
@@ -981,6 +1087,8 @@ function buildSession(s) {
   }
   MODE_SET[s.id] = setMode;
   setMode(null, true);
+  // Hide the slides option if this checkpoint's slide images aren't uploaded yet.
+  if (s.slides) { const probe = new Image(); probe.onerror = () => { choice.firstChild.hidden = true; segBtns[0].hidden = true; if (mode[s.id] === "slides") setMode("games", true); }; probe.src = `${s.slides.dir}/sheet-1.jpg`; }
   panelsEl.append(h("section", { class: "panel", id: "panel-" + s.id, role: "tabpanel", hidden: true },
     h("div", { class: "wrap" },
       h("div", { class: "s-hero", id: "hero-" + s.id },
